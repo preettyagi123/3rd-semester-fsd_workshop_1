@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Complaints</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>Campus Complaint &amp; Maintenance</h1><nav><a href="index.html">Student</a><a href="admin.html">Admin</a></nav></header>
+<main>
+<p id="msg" role="status"></p>
+<form id="form">
+<h2 id="formTitle">New complaint</h2>
+<input name="studentName" placeholder="Your name" maxlength="60" required>
+<input name="rollNo" placeholder="Roll number" maxlength="20" required>
+<input name="title" placeholder="Short title" maxlength="100" required>
+<select name="category" required><option value="">Select category</option><option>Electrical</option><option>Cleaning</option><option>Infrastructure</option><option>Internet/Wi-Fi</option><option>Water</option><option>Other</option></select>
+<input name="location" placeholder="Block and room" maxlength="100" required>
+<textarea name="description" placeholder="Describe the problem" maxlength="1000" rows="4" required></textarea>
+<button>Save complaint</button> <button type="reset">Clear</button>
+</form>
+<form id="search">
+<h2>Track my complaints</h2>
+<input id="roll" placeholder="Roll number" required><button>Search</button>
+</form>
+<section id="list"></section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/student.js"></script>
+</body>
+</html>

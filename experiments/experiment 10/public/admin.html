@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Campus Complaints</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>Campus Complaint &amp; Maintenance</h1><nav><a href="index.html">Student</a><a href="admin.html">Admin</a></nav></header>
+<main>
+<p id="msg" role="status"></p>
+<p id="counts"></p>
+<select id="status"><option value="">All statuses</option><option>Pending</option><option>In Progress</option><option>Resolved</option></select>
+<select id="category"><option value="">All categories</option><option>Electrical</option><option>Cleaning</option><option>Infrastructure</option><option>Internet/Wi-Fi</option><option>Water</option><option>Other</option></select>
+<section id="list"></section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

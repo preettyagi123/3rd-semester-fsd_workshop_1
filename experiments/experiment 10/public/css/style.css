@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef1f4; color: #1c2733; }
+header { background: #6d1f24; color: #fff; padding: 1rem; text-align: center; border-bottom: 5px solid #f2b21b; }
+h1 { margin: 0 0 .5rem; font-size: 1.4rem; }
+nav a { color: #ffd66b; margin: 0 .7rem; }
+main { max-width: 720px; margin: auto; padding: 1rem; }
+form, .card { background: #fff; border: 1px solid #d5dce3; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; overflow-wrap: anywhere; }
+input, select, textarea { width: 100%; padding: .6rem; margin-bottom: .6rem; border: 1px solid #b9c4cf; border-radius: 6px; font: inherit; }
+button { padding: .5rem 1rem; margin: .5rem .4rem 0 0; border: 0; border-radius: 6px; background: #6d1f24; color: #fff; cursor: pointer; }
+.badge { display: inline-block; font-size: .8rem; padding: .2rem .6rem; border-radius: 99px; }
+.Pending { background: #ffedb8; color: #714c00; }
+.InProgress { background: #d6e8ff; color: #0b4a8f; }
+.Resolved { background: #d5f2de; color: #14602c; }
+.success { color: #14602c; }
+.error { color: #b00020; }

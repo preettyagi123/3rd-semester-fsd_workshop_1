@@ -1,0 +1,101 @@
+{
+ "info": {
+  "name": "Campus Complaints",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "variable": [
+  {
+   "key": "url",
+   "value": "http://localhost:3000/api/complaints"
+  },
+  {
+   "key": "id",
+   "value": "paste_id_here"
+  }
+ ],
+ "item": [
+  {
+   "name": "Create",
+   "request": {
+    "method": "POST",
+    "url": "{{url}}",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"studentName\":\"Preet\",\"rollNo\":\"DEMO1\",\"title\":\"Fan broken\",\"description\":\"Fan is not working\",\"location\":\"Room 101\",\"category\":\"Electrical\"}"
+    }
+   }
+  },
+  {
+   "name": "List",
+   "request": {
+    "method": "GET",
+    "url": "{{url}}",
+    "header": []
+   }
+  },
+  {
+   "name": "Filter",
+   "request": {
+    "method": "GET",
+    "url": "{{url}}?status=Pending&category=Water",
+    "header": []
+   }
+  },
+  {
+   "name": "View one",
+   "request": {
+    "method": "GET",
+    "url": "{{url}}/{{id}}",
+    "header": []
+   }
+  },
+  {
+   "name": "Edit",
+   "request": {
+    "method": "PUT",
+    "url": "{{url}}/{{id}}",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"title\":\"Fan still broken\"}"
+    }
+   }
+  },
+  {
+   "name": "Change status",
+   "request": {
+    "method": "PUT",
+    "url": "{{url}}/{{id}}/status",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"status\":\"In Progress\"}"
+    }
+   }
+  },
+  {
+   "name": "Delete",
+   "request": {
+    "method": "DELETE",
+    "url": "{{url}}/{{id}}",
+    "header": []
+   }
+  }
+ ]
+}
